@@ -2,12 +2,11 @@
 
 Master 2 Economics student.
 
-I am interested in applying economic frameworks to real-world problems and utilizing the analytical tools developed within the field.
-
 ### Skills
 - **Economic Analysis:** R, Python
 - **Web Development:** TypeScript, JavaScript
-- **Infrastructure:** Docker
+- **Infrastructure:** Google Cloud, Terraform, Docker
+- **CI/CD** GitHub Actions
 
 ### Links
 - [tomoyahiroe.net](https://tomoyahiroe.net)
